@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "256769515282",
+    "project_id": "kreedaprerana",
+    "storage_bucket": "kreedaprerana.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:256769515282:android:3560f85a2d01f93bd49dcb",
+        "android_client_info": {
+          "package_name": "com.example.kreedapreranascout"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeiEXwo8lD6k0BqDP13dtC3MF1ROyu58U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:256769515282:android:0f97e42aedbcdc5cd49dcb",
+        "android_client_info": {
+          "package_name": "com.example.talenttrail"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeiEXwo8lD6k0BqDP13dtC3MF1ROyu58U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
